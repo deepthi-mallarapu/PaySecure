@@ -1,5 +1,0 @@
-com\paysecure\model\Status.class
-com\paysecure\PaysecureApplication.class
-com\paysecure\repository\TransactionRepository.class
-com\paysecure\controller\PaymentController.class
-com\paysecure\model\Transaction.class
