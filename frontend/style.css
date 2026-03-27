@@ -1,0 +1,96 @@
+body {
+    background: #0f172a;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+}
+
+.header {
+    margin-top: 50px;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #cbd5f5;
+    margin-bottom: 20px;
+}
+
+.nav {
+    margin: 20px 0;
+}
+
+button {
+    background: #38bdf8;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    margin: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+.section {
+    margin-top: 40px;
+}
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    width: 220px;
+    margin-bottom: 15px;
+}
+
+table {
+    margin: auto;
+    margin-top: 25px;
+    width: 85%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 14px;
+    border-bottom: 1px solid #333;
+}
+
+th {
+    background: #1e293b;
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.success {
+    color: #22c55e;
+    font-weight: bold;
+}
+
+.failed {
+    color: #ef4444;
+    font-weight: bold;
+}
+
+.pending {
+    color: #facc15;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}

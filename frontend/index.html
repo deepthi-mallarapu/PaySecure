@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>PaySecure</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Razorpay -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1> PaySecure</h1>
+        <p>
+            Secure payment system with Razorpay integration, real-time processing, fraud detection, and transaction
+            tracking.
+        </p>
+    </div>
+
+    <!-- NAV -->
+    <div class="nav">
+        <button onclick="showPayment()">Payment</button>
+        <button onclick="showDashboard()">Dashboard</button>
+    </div>
+
+    <!-- PAYMENT -->
+    <div id="paymentSection" class="section">
+        <input type="number" id="amount" placeholder="Enter amount">
+        <br><br>
+        <button onclick="startPayment()">Pay Now</button>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div id="dashboardSection" class="section hidden">
+
+        <h2>📊 Transaction Dashboard</h2>
+
+        <button onclick="loadTransactions()">Refresh</button>
+
+        <table id="table">
+            <tr>
+                <th>Order ID</th>
+                <th>Amount</th>
+                <th>Status</th>
+                <th>Suspicious</th>
+                <th>Time</th>
+            </tr>
+        </table>
+
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
